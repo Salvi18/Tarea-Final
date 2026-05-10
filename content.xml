@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605101739130QYNIA</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026051017391377E2WG</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>PRODUCTO FINAL CURSO CDD B2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Proyecto Trabajamos el Huerto</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>SALVADORA CAPEL HERNÁNDEZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778426599786</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>7310b56a-0e4f-47f6-b4f1-21ac052dacc3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778422237085-kzcytqmuw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778422237085-kzcytqmuw</odePageId>
+      <odeBlockId>block-1778422251427-x17lpxa5d</odeBlockId>
+      <blockName>TRABAJAMOS EN EL HUERTO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778422237085-kzcytqmuw</odePageId>
+          <odeBlockId>block-1778422251427-x17lpxa5d</odeBlockId>
+          <odeIdeviceId>idevice-1778422251423-g04zw4ouj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El centro de interés de nuestro proyecto son las plantas, de modo que durante 4 semanas con el alumnado de 3º de Educación Primaria, para contribuir a la reconstrucción del huerto escolar. La necesidad de crear esta situación de aprendizaje surge por la preocupación de un grupo de alumnos con el estado en que se encuentra actualmente el huerto de nuestro centro. De modo que, aprovecharemos esta inquietud del alumnado para trabajar juntos en la recuperación de nuestro huerto, conociendo como parte fundamental del proceso las plantas y sus cuidados.</p>
+<p>Así se pretende que el alumnado adquiera competencias que le permitan poder diseñar y poner en práctica un proyecto en el que, a través del área de matemáticas, se trabajen saberes como el perímetro, áreas, distribución del espacio, cálculos, etc.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778422251423-g04zw4ouj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El centro de interés de nuestro proyecto son las plantas, de modo que durante 4 semanas con el alumnado de 3º de Educación Primaria, para contribuir a la reconstrucción del huerto escolar. La necesidad de crear esta situación de aprendizaje surge por la preocupación de un grupo de alumnos con el estado en que se encuentra actualmente el huerto de nuestro centro. De modo que, aprovecharemos esta inquietud del alumnado para trabajar juntos en la recuperación de nuestro huerto, conociendo como parte fundamental del proceso las plantas y sus cuidados.</p>\n<p>Así se pretende que el alumnado adquiera competencias que le permitan poder diseñar y poner en práctica un proyecto en el que, a través del área de matemáticas, se trabajen saberes como el perímetro, áreas, distribución del espacio, cálculos, etc.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778422346127-jrjjstx59</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778422346127-jrjjstx59</odePageId>
+      <odeBlockId>block-1778422440443-l52dv85e6</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778422346127-jrjjstx59</odePageId>
+          <odeBlockId>block-1778422440443-l52dv85e6</odeBlockId>
+          <odeIdeviceId>idevice-1778422440437-p9hyi63ip</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778422440437-p9hyi63ip" title="" href="{{context_path}}/content/resources/infografía.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/infografía.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778422440437-p9hyi63ip","img_0":{"img":"{{context_path}}/content/resources/infografía.png","thumbnail":"{{context_path}}/content/resources/infografía.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778422521104-8vg42hdld</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778422521104-8vg42hdld</odePageId>
+      <odeBlockId>block-1778422576075-5binherd1</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778422521104-8vg42hdld</odePageId>
+          <odeBlockId>block-1778422576075-5binherd1</odeBlockId>
+          <odeIdeviceId>idevice-1778422576066-ku6zdiq44</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Como producto final de nuestro proyecto realizaremos una infografíasa través de Canva que recojan los puntos clave a tratar para conseguir nuestro reto, es decir, lo más importante que debemos tener en cuenta en nuestra misión de trabajo en el huerto. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778422576066-ku6zdiq44","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Como producto final de nuestro proyecto realizaremos una infografíasa través de Canva que recojan los puntos clave a tratar para conseguir nuestro reto, es decir, lo más importante que debemos tener en cuenta en nuestra misión de trabajo en el huerto. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778422733179-58tu8pi15</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778422733179-58tu8pi15</odePageId>
+      <odeBlockId>block-1778422736203-e6b5w3fkm</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778422733179-58tu8pi15</odePageId>
+          <odeBlockId>block-1778422736203-e6b5w3fkm</odeBlockId>
+          <odeIdeviceId>idevice-1778422736199-xl814i7ty</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En los siguientes enlaces encontraremos información relativa a:</p>
+<p>- Herramientas, tutoriales, vídeos o recursos útiles para hacer el proyecto.</p>
+<p><a href="https://padlet.com/salvi186/recuperamos-el-huerto-fyq5m03e5wodhiik">https://padlet.com/salvi186/recuperamos-el-huerto-fyq5m03e5wodhiik</a></p>
+<p>- Herramientas, app, tutoriales, del día a día para la gestión de tu aula.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAA1hZB_IAA41_W1JV9w==">https://www.symbaloo.com/shared/AAAAA1hZB_IAA41_W1JV9w==</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778422736199-xl814i7ty","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En los siguientes enlaces encontraremos información relativa a:</p>\n<p>- Herramientas, tutoriales, vídeos o recursos útiles para hacer el proyecto.</p>\n<p><a href=\"https://padlet.com/salvi186/recuperamos-el-huerto-fyq5m03e5wodhiik\">https://padlet.com/salvi186/recuperamos-el-huerto-fyq5m03e5wodhiik</a></p>\n<p>- Herramientas, app, tutoriales, del día a día para la gestión de tu aula.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAA1hZB_IAA41_W1JV9w==\">https://www.symbaloo.com/shared/AAAAA1hZB_IAA41_W1JV9w==</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778422974347-5oj41j7e5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Aspectos organizativos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Aspectos organizativos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778422974347-5oj41j7e5</odePageId>
+      <odeBlockId>block-1778423017059-7y013bb78</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778422974347-5oj41j7e5</odePageId>
+          <odeBlockId>block-1778423017059-7y013bb78</odeBlockId>
+          <odeIdeviceId>idevice-1778423017054-xap6krgah</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778423017054-xap6krgah" title="" href="{{context_path}}/content/resources/Mapa mental.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Mapa mental.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778423017054-xap6krgah","img_0":{"img":"{{context_path}}/content/resources/Mapa mental.png","thumbnail":"{{context_path}}/content/resources/Mapa mental.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778423044055-1czfkl4dn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Criterios de Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778423044055-1czfkl4dn</odePageId>
+      <odeBlockId>block-1778423045892-4b9l1awso</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778423044055-1czfkl4dn</odePageId>
+          <odeBlockId>block-1778423045892-4b9l1awso</odeBlockId>
+          <odeIdeviceId>idevice-1778423045891-knw62oqu5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para la evaluación de nuestro proyecto tendremos en cuenta los criterios de evaluación que siguen:</p>
+<table border="1" style="width: 100.047%; background-color: #bfedd2; border-color: #2dc26b; border-style: double; height: 524px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 37.5083%; height: 32.8px;">TAREA</td>
+<td style="width: 62.4695%; height: 32.8px;">CRITERIO DE EVALACIÓN</td>
+</tr>
+<tr style="height: 96.8px;">
+<td style="width: 37.5083%; height: 96.8px;">
+<p>Visitar el lugar e investigar-idear posibles opciones para la recuperación</p>
+</td>
+<td style="width: 62.4695%; height: 96.8px;">
+<p>2.1.a. Comenzar a comparar y a emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución.</p>
+</td>
+</tr>
+<tr style="height: 80.8px;">
+<td style="width: 37.5083%; height: 80.8px;">
+<p>Búsqueda de información de tipos de planta aptas para el huerto escolar</p>
+</td>
+<td style="width: 62.4695%; height: 80.8px;">3.1.a. Realizar y comenzar a  analizar conjeturas matemáticas sencillas, investigando patrones, propiedades y relaciones de forma pautada, explorando fenómenos y ordenando ideas con sentido.</td>
+</tr>
+<tr style="height: 208.8px;">
+<td style="width: 37.5083%; height: 208.8px;">
+<p>Estudio de las dimensiones del lugar y diseño del plano</p>
+<p><br /></p>
+</td>
+<td style="width: 62.4695%; height: 208.8px;">
+<p>3.1.a. Realizar y comenzar a  analizar conjeturas matemáticas sencillas, investigando patrones, propiedades y relaciones de forma pautada, explorando fenómenos y ordenando ideas con sentido.</p>
+<p>6.2.a. Comenzar a analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal a través de medios tradicionales o digitales</p>
+</td>
+</tr>
+<tr style="height: 104.8px;">
+<td style="width: 37.5083%; height: 104.8px;">
+<p>Plantación y cuidado</p>
+<p><br /></p>
+</td>
+<td style="width: 62.4695%; height: 104.8px;">6.2.a. Comenzar a analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal a través de medios tradicionales o digitales</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778423045891-knw62oqu5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para la evaluación de nuestro proyecto tendremos en cuenta los criterios de evaluación que siguen:</p>\n<table border=\"1\" style=\"width: 100.047%; background-color: #bfedd2; border-color: #2dc26b; border-style: double; height: 524px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 37.5083%; height: 32.8px;\">TAREA</td>\n<td style=\"width: 62.4695%; height: 32.8px;\">CRITERIO DE EVALACIÓN</td>\n</tr>\n<tr style=\"height: 96.8px;\">\n<td style=\"width: 37.5083%; height: 96.8px;\">\n<p>Visitar el lugar e investigar-idear posibles opciones para la recuperación</p>\n</td>\n<td style=\"width: 62.4695%; height: 96.8px;\">\n<p>2.1.a. Comenzar a comparar y a emplear diferentes estrategias para resolver un problema de forma pautada, implicándose en la resolución.</p>\n</td>\n</tr>\n<tr style=\"height: 80.8px;\">\n<td style=\"width: 37.5083%; height: 80.8px;\">\n<p>Búsqueda de información de tipos de planta aptas para el huerto escolar</p>\n</td>\n<td style=\"width: 62.4695%; height: 80.8px;\">3.1.a. Realizar y comenzar a  analizar conjeturas matemáticas sencillas, investigando patrones, propiedades y relaciones de forma pautada, explorando fenómenos y ordenando ideas con sentido.</td>\n</tr>\n<tr style=\"height: 208.8px;\">\n<td style=\"width: 37.5083%; height: 208.8px;\">\n<p>Estudio de las dimensiones del lugar y diseño del plano</p>\n<p><br /></p>\n</td>\n<td style=\"width: 62.4695%; height: 208.8px;\">\n<p>3.1.a. Realizar y comenzar a  analizar conjeturas matemáticas sencillas, investigando patrones, propiedades y relaciones de forma pautada, explorando fenómenos y ordenando ideas con sentido.</p>\n<p>6.2.a. Comenzar a analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal a través de medios tradicionales o digitales</p>\n</td>\n</tr>\n<tr style=\"height: 104.8px;\">\n<td style=\"width: 37.5083%; height: 104.8px;\">\n<p>Plantación y cuidado</p>\n<p><br /></p>\n</td>\n<td style=\"width: 62.4695%; height: 104.8px;\">6.2.a. Comenzar a analizar y explicar, de forma verbal o gráfica, ideas y procesos matemáticos sencillos, los pasos seguidos en la resolución de un problema o los resultados matemáticos, empleando el lenguaje verbal a través de medios tradicionales o digitales</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778424011399-ahzhj0dq5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778424011399-ahzhj0dq5</odePageId>
+      <odeBlockId>block-1778424101814-i6kf8dzgp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778424011399-ahzhj0dq5</odePageId>
+          <odeBlockId>block-1778424101814-i6kf8dzgp</odeBlockId>
+          <odeIdeviceId>idevice-1778424101811-1pob7k4f0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Las herramientas de evaluación que se utilizarán en este proyecto serán las que siguen en el siguiente enlace: </p>
+<p><a href="https://docs.google.com/document/d/1O5UzJhbcCy0ArVBi3_tF_sPBK84ouv1_/edit?usp=sharing&amp;ouid=102083955674312834647&amp;rtpof=true&amp;sd=true">https://docs.google.com/document/d/1O5UzJhbcCy0ArVBi3_tF_sPBK84ouv1_/edit?usp=sharing&amp;ouid=102083955674312834647&amp;rtpof=true&amp;sd=true</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778424101811-1pob7k4f0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Las herramientas de evaluación que se utilizarán en este proyecto serán las que siguen en el siguiente enlace: </p>\n<p><a href=\"https://docs.google.com/document/d/1O5UzJhbcCy0ArVBi3_tF_sPBK84ouv1_/edit?usp=sharing&amp;ouid=102083955674312834647&amp;rtpof=true&amp;sd=true\">https://docs.google.com/document/d/1O5UzJhbcCy0ArVBi3_tF_sPBK84ouv1_/edit?usp=sharing&amp;ouid=102083955674312834647&amp;rtpof=true&amp;sd=true</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778424216869-8do2kel4s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778424216869-8do2kel4s</odePageId>
+      <odeBlockId>block-1778424310207-nrqzl6lpl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778424216869-8do2kel4s</odePageId>
+          <odeBlockId>block-1778424310207-nrqzl6lpl</odeBlockId>
+          <odeIdeviceId>idevice-1778424310205-kp4zp3i0g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A través del siguiente enlace se puede consultar la guía didáctica del proyecto.</p>
+<p><a href="https://drive.google.com/file/d/18eE43IsaNZfyKwNfl21ex4yXy3th7DNA/view?usp=sharing">https://drive.google.com/file/d/18eE43IsaNZfyKwNfl21ex4yXy3th7DNA/view?usp=sharing</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778424310205-kp4zp3i0g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A través del siguiente enlace se puede consultar la guía didáctica del proyecto.</p>\n<p><a href=\"https://drive.google.com/file/d/18eE43IsaNZfyKwNfl21ex4yXy3th7DNA/view?usp=sharing\">https://drive.google.com/file/d/18eE43IsaNZfyKwNfl21ex4yXy3th7DNA/view?usp=sharing</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778424389524-4klnli5qc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778424389524-4klnli5qc</odePageId>
+      <odeBlockId>block-1778424392831-rjwy255c3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778424389524-4klnli5qc</odePageId>
+          <odeBlockId>block-1778424392831-rjwy255c3</odeBlockId>
+          <odeIdeviceId>idevice-1778424392830-z5r2xo4f2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría: Salvadora Capel Hernández</p>
+<p>Descripción: Este eXeLearning es el producto final del curso de Competencia Digital Docente. </p>
+<p>Licencia de uso:</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" width="177" height="66" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778424392830-z5r2xo4f2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría: Salvadora Capel Hernández</p>\n<p>Descripción: Este eXeLearning es el producto final del curso de Competencia Digital Docente. </p>\n<p>Licencia de uso:</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" width=\"177\" height=\"66\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
